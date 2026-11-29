@@ -1,0 +1,43 @@
+ docs/pruebas/datos/CP-01.txt          |  10 [32m+++[m
+ docs/pruebas/datos/CP-02.txt          |  10 [32m+++[m
+ docs/pruebas/datos/CP-03.txt          |  10 [32m+++[m
+ docs/pruebas/datos/CP-04.txt          |  10 [32m+++[m
+ docs/pruebas/datos/CP-05.txt          |   4 [32m+[m
+ docs/pruebas/datos/CP-06.txt          |   3 [32m+[m
+ docs/pruebas/datos/CP-07.txt          |   3 [32m+[m
+ docs/pruebas/datos/CP-08.txt          |   3 [32m+[m
+ docs/pruebas/datos/CP-09.txt          |   3 [32m+[m
+ docs/pruebas/datos/CP-10.txt          |   1 [32m+[m
+ docs/pruebas/datos/CP-11.txt          |   4 [32m+[m
+ docs/pruebas/datos/CP-13.txt          |   0
+ docs/pruebas/datos/CP-14.txt          |   2 [32m+[m
+ docs/pruebas/datos/CP-15.txt          |   2 [32m+[m
+ docs/pruebas/datos/CP-16.txt          |   3 [32m+[m
+ docs/pruebas/datos/CP-17.txt          |   2 [32m+[m
+ docs/pruebas/datos/CP-18.txt          |   5 [32m++[m
+ docs/pruebas/datos/CP-19.txt          |   2 [32m+[m
+ docs/pruebas/datos/CP-20.txt          |   3 [32m+[m
+ docs/pruebas/datos/CP-21.txt          |   3 [32m+[m
+ docs/pruebas/evidencias/CP-01.txt     | Bin [31m0[m -> [32m424[m bytes
+ docs/pruebas/evidencias/CP-02.txt     | Bin [31m0[m -> [32m420[m bytes
+ docs/pruebas/evidencias/CP-03.txt     | Bin [31m0[m -> [32m424[m bytes
+ docs/pruebas/evidencias/CP-04.txt     | Bin [31m0[m -> [32m420[m bytes
+ docs/pruebas/evidencias/CP-05.txt     | Bin [31m0[m -> [32m412[m bytes
+ docs/pruebas/evidencias/CP-06.txt     | Bin [31m0[m -> [32m416[m bytes
+ docs/pruebas/evidencias/CP-07.txt     | Bin [31m0[m -> [32m410[m bytes
+ docs/pruebas/evidencias/CP-08.txt     | Bin [31m0[m -> [32m900[m bytes
+ docs/pruebas/evidencias/CP-09.txt     | Bin [31m0[m -> [32m430[m bytes
+ docs/pruebas/evidencias/CP-10.txt     | Bin [31m0[m -> [32m788[m bytes
+ docs/pruebas/evidencias/CP-11.txt     | Bin [31m0[m -> [32m788[m bytes
+ docs/pruebas/evidencias/CP-12.txt     | Bin [31m0[m -> [32m934[m bytes
+ docs/pruebas/evidencias/CP-13.txt     | Bin [31m0[m -> [32m788[m bytes
+ docs/pruebas/evidencias/CP-14.txt     | Bin [31m0[m -> [32m778[m bytes
+ docs/pruebas/evidencias/CP-15.txt     | Bin [31m0[m -> [32m778[m bytes
+ docs/pruebas/evidencias/CP-16.txt     | Bin [31m0[m -> [32m838[m bytes
+ docs/pruebas/evidencias/CP-17.txt     | Bin [31m0[m -> [32m868[m bytes
+ docs/pruebas/evidencias/CP-18.txt     | Bin [31m0[m -> [32m410[m bytes
+ docs/pruebas/evidencias/CP-19.txt     | Bin [31m0[m -> [32m852[m bytes
+ docs/pruebas/evidencias/CP-20.txt     | Bin [31m0[m -> [32m900[m bytes
+ docs/pruebas/evidencias/CP-21.txt     | Bin [31m0[m -> [32m430[m bytes
+ docs/revision-codigo/lista-chequeo.md | 135 [32m++++++++++++++++++++++++++++++++++[m
+ 42 files changed, 218 insertions(+)
